@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#eef6ff" />
+    <meta name="description" content="考研保过班签约前，先对照合同试算退费金额，核对扣费条件，生成提问清单。无需登录，可直接查看示例报告。" />
+    <meta name="referrer" content="no-referrer" />
+    <title>退费算得清 · 保过班签约前自查</title>
+    <link rel="icon" href="./mark.svg" />
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./app.js" defer></script>
+  </head>
+  <body data-stage="0">
+    <!-- Shared artwork for the walkthrough and material cards. -->
+    <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" style="position:absolute">
+      <defs>
+        <linearGradient id="blue" x1=".18" x2=".72" y1="0" y2="1"><stop stop-color="#a2dfff"/><stop offset=".48" stop-color="#579dff"/><stop offset="1" stop-color="#2451f8"/></linearGradient>
+        <linearGradient id="pearl" x1="0" x2=".25" y1="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#d7ebff"/></linearGradient>
+        <linearGradient id="gold" x1=".45" x2=".62" y1="0" y2="1"><stop stop-color="#ffef92"/><stop offset=".48" stop-color="#ffce49"/><stop offset="1" stop-color="#ff9b0e"/></linearGradient>
+        <linearGradient id="aqua" x1=".05" x2=".68" y1="0" y2="1"><stop stop-color="#affff6"/><stop offset=".4" stop-color="#49e3c3"/><stop offset="1" stop-color="#06aea2"/></linearGradient>
+        <linearGradient id="violet" x1=".18" x2=".72" y1="0" y2="1"><stop stop-color="#d3caff"/><stop offset=".46" stop-color="#ae9bff"/><stop offset="1" stop-color="#704deb"/></linearGradient>
+        <filter id="cast" x="-60%" y="-60%" width="230%" height="240%"><feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="#3656ba" flood-opacity=".22"/></filter>
+        <filter id="rim" x="-60%" y="-60%" width="230%" height="240%"><feDropShadow dx="0" dy="2" stdDeviation="1" flood-color="#234287" flood-opacity=".25"/></filter>
+        <symbol id="files" viewBox="0 0 120 120">
+          <g transform="translate(5 0) rotate(-10 55 62)" filter="url(#cast)">
+            <path d="M10 35Q10 26 20 26H41Q46 26 50 31L56 37H90Q99 37 99 47V91Q99 99 90 99H20Q10 99 10 89Z" fill="#2550ed"/>
+            <path d="M10 31Q10 22 20 22H41Q46 22 50 27L56 33H90Q99 33 99 43V87Q99 95 90 95H20Q10 95 10 85Z" fill="url(#blue)"/>
+            <rect x="17" y="35" width="69" height="48" rx="7" fill="#9ac4ff"/>
+            <g transform="rotate(14 57 51)" filter="url(#rim)">
+              <rect x="28" y="18" width="61" height="65" rx="6" fill="url(#pearl)" stroke="white" stroke-width="2"/>
+              <path d="M38 30H65M38 39H77M38 48H64" stroke="#a6c4fb" stroke-width="4" stroke-linecap="round"/>
+            </g>
+            <path d="M11 86 16 57Q17 49 26 49H96Q106 49 104 58L99 88Q97 97 88 97H20Q10 97 11 86Z" fill="url(#blue)" stroke="#9ccfff" stroke-width="1.6"/>
+            <path d="M48 74H68M58 64V84" stroke="white" stroke-linecap="round" stroke-width="6" filter="url(#rim)"/>
+          </g>
+        </symbol>
+        <symbol id="abacus" viewBox="0 0 120 120">
+          <g transform="rotate(11 58 65)" filter="url(#cast)">
+            <rect x="24" y="13" width="73" height="91" rx="14" fill="#344ec4"/>
+            <rect x="26" y="9" width="73" height="91" rx="14" fill="url(#blue)" stroke="#abd4ff" stroke-width="1.5"/>
+            <rect x="34" y="17" width="57" height="28" rx="7" fill="#3f6fd8"/>
+            <rect x="35" y="19" width="55" height="26" rx="6" fill="url(#pearl)"/>
+            <text x="82" y="40" text-anchor="end" font-size="21" font-family="Arial" font-weight="bold" fill="#2451bc">¥</text>
+            <g fill="white" filter="url(#rim)"><rect x="35" y="51" width="15" height="10" rx="4"/><rect x="55" y="51" width="15" height="10" rx="4"/><rect x="75" y="51" width="15" height="10" rx="4"/><rect x="35" y="66" width="15" height="10" rx="4"/><rect x="55" y="66" width="15" height="10" rx="4"/><rect x="35" y="81" width="15" height="10" rx="4"/><rect x="55" y="81" width="15" height="10" rx="4"/><rect x="75" y="66" width="15" height="25" rx="4" fill="url(#gold)"/></g>
+          </g>
+          <g transform="translate(33 86) rotate(-15)" filter="url(#rim)"><circle r="21" fill="#e28813"/><circle cy="-2" r="20" fill="url(#gold)" stroke="#ffe778" stroke-width="2"/><path d="M-7-10 0-2 7-10M-6-2H6M-6 3H6M0-2V9" fill="none" stroke="#fffcba" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+        </symbol>
+        <symbol id="chat" viewBox="0 0 120 120">
+          <g filter="url(#cast)" transform="rotate(-9 59 60)">
+            <path d="M30 16H72Q93 16 93 37V57Q93 78 72 78H43L26 91Q22 94 22 88V76Q9 72 9 57V37Q9 16 30 16Z" fill="#433acf"/>
+            <path d="M30 12H72Q93 12 93 33V53Q93 74 72 74H43L26 87Q22 90 22 84V72Q9 68 9 53V33Q9 12 30 12Z" fill="url(#violet)" stroke="#ddd6ff" stroke-width="1.3"/>
+            <g fill="white" filter="url(#rim)"><circle cx="32" cy="42" r="5.6"/><circle cx="51" cy="42" r="5.6"/><circle cx="70" cy="42" r="5.6"/></g>
+          </g>
+          <g filter="url(#cast)" transform="rotate(9 80 82)">
+            <path d="M65 52H95Q109 52 109 67V82Q109 92 100 96V104Q100 109 95 106L83 97H65Q50 97 50 82V67Q50 52 65 52Z" fill="url(#pearl)" stroke="#fff" stroke-width="2"/>
+            <path d="M67 75 76 83 92 67" fill="none" stroke="#785df5" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          </g>
+        </symbol>
+        <symbol id="invoice" viewBox="0 0 120 120">
+          <g filter="url(#cast)" transform="rotate(9 60 60)">
+            <rect x="21" y="13" width="77" height="94" rx="14" fill="#179a89"/><rect x="21" y="9" width="77" height="94" rx="14" fill="url(#aqua)"/>
+            <rect x="30" y="20" width="59" height="71" rx="6" fill="url(#pearl)"/>
+            <path d="M42 34H76M42 45H64M42 56H75" stroke="#8dd8cf" stroke-width="6" stroke-linecap="round"/>
+            <circle cx="83" cy="80" r="23" fill="url(#aqua)" filter="url(#cast)"/><path d="m72 80 8 8 15-17" stroke="white" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+          </g>
+        </symbol>
+      </defs>
+    </svg>
+    <header>
+      <div class="nav shell">
+        <button class="brand" data-act="home" aria-label="退费算得清，回到首页">
+          <img src="./mark.svg" alt="" width="41" height="41" />退费算得清
+        </button>
+        <nav id="nav-actions" aria-label="使用与隐私"></nav>
+      </div>
+    </header>
+    <main id="app" class="shell" tabindex="-1"></main>
+    <footer class="shell">
+      <span>© 退费算得清 · 第 13 组</span
+      ><span>仅供签约前自查，不构成法律意见。实际退费以具体约定和事实为准。</span>
+    </footer>
+    <dialog id="dialog" aria-labelledby="modalTitle"></dialog>
+    <div id="toast" role="status" aria-live="polite"></div>
+    <noscript>请启用 JavaScript 以使用本地自查。</noscript>
+  </body>
+</html>

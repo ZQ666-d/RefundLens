@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 700 550" fill="none">
+<title>用放大镜查看培训合同中的退费条款</title>
+<defs>
+  <linearGradient id="boardSide" x1="0" y1="0" x2=".2" y2="1"><stop stop-color="#6ea8ff"/><stop offset=".28" stop-color="#2869f6"/><stop offset=".88" stop-color="#1d4ad9"/><stop offset="1" stop-color="#1636af"/></linearGradient>
+  <linearGradient id="board" x1=".2" y1="0" x2=".8" y2="1"><stop stop-color="#99caff"/><stop offset=".23" stop-color="#629fff"/><stop offset=".58" stop-color="#3677ff"/><stop offset="1" stop-color="#1850e6"/></linearGradient>
+  <linearGradient id="edge" x1="0" y1="0" x2=".3" y2="1"><stop stop-color="#f6fcff"/><stop offset=".4" stop-color="#acd3ff"/><stop offset="1" stop-color="#5c9cff"/></linearGradient>
+  <linearGradient id="paper" x1=".4" y1="0" x2=".65" y2="1"><stop stop-color="#deedff"/><stop offset=".14" stop-color="#fff"/><stop offset=".7" stop-color="#fcfdff"/><stop offset="1" stop-color="#dbe9ff"/></linearGradient>
+  <linearGradient id="silver" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".13" stop-color="#edf6ff"/><stop offset=".32" stop-color="#c0d2ee"/><stop offset=".62" stop-color="#f4fbff"/><stop offset=".85" stop-color="#acc1ec"/><stop offset="1" stop-color="#7f99c8"/></linearGradient>
+  <linearGradient id="clasp" x1="0" y1="0" x2="1" y2=".18"><stop stop-color="#99b6ee"/><stop offset=".09" stop-color="#f1f7ff"/><stop offset=".4" stop-color="white"/><stop offset=".77" stop-color="#c7d9fa"/><stop offset=".94" stop-color="#e7f3ff"/><stop offset="1" stop-color="#91ace1"/></linearGradient>
+  <linearGradient id="grip" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#182bbc"/><stop offset=".1" stop-color="#3268ff"/><stop offset=".25" stop-color="#679cff"/><stop offset=".42" stop-color="#326aff"/><stop offset=".7" stop-color="#173bd1"/><stop offset=".92" stop-color="#102081"/><stop offset="1" stop-color="#1d43ce"/></linearGradient>
+  <linearGradient id="ring" x1=".12" y1=".1" x2=".86" y2=".85"><stop stop-color="#d4f4ff"/><stop offset=".27" stop-color="#6aa6fc"/><stop offset=".66" stop-color="#1952e9"/><stop offset="1" stop-color="#1134ac"/></linearGradient>
+  <linearGradient id="metal" x1=".12" y1=".05" x2=".94" y2=".94"><stop stop-color="#fff"/><stop offset=".11" stop-color="#bbd4fc"/><stop offset=".29" stop-color="#7297d6"/><stop offset=".4" stop-color="#f8ffff"/><stop offset=".63" stop-color="#b0c8f9"/><stop offset=".72" stop-color="#7892d6"/><stop offset=".84" stop-color="#e7f6ff"/><stop offset="1" stop-color="#789ce8"/></linearGradient>
+  <radialGradient id="glass" cx=".43" cy=".39" r=".6"><stop stop-color="#fff"/><stop offset=".57" stop-color="#fbfeff"/><stop offset=".8" stop-color="#e1f2ff"/><stop offset=".94" stop-color="#b9e1ff"/><stop offset="1" stop-color="#7cabe7"/></radialGradient>
+  <linearGradient id="shine" x1=".33" y1=".02" x2=".55" y2=".64"><stop stop-color="white" stop-opacity=".92"/><stop offset="1" stop-color="white" stop-opacity="0"/></linearGradient>
+  <linearGradient id="shield" x1=".22" y1="0" x2=".66" y2="1"><stop stop-color="#96dcff"/><stop offset=".32" stop-color="#429fff"/><stop offset=".72" stop-color="#256af6"/><stop offset="1" stop-color="#163ecb"/></linearGradient>
+  <linearGradient id="tick" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".7" stop-color="#fff"/><stop offset="1" stop-color="#d6efff"/></linearGradient>
+  <linearGradient id="gold" x1=".2" y1="0" x2=".64" y2="1"><stop stop-color="#fff9a7"/><stop offset=".32" stop-color="#ffdc58"/><stop offset=".65" stop-color="#ffb529"/><stop offset="1" stop-color="#f39910"/></linearGradient>
+  <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fffebc"/><stop offset=".4" stop-color="#ffeb74"/><stop offset=".76" stop-color="#ffbc35"/><stop offset="1" stop-color="#fff58e"/></linearGradient>
+  <linearGradient id="grooves"><stop stop-color="#e78510"/><stop offset=".08" stop-color="#ffbb25"/><stop offset=".29" stop-color="#fff083"/><stop offset=".44" stop-color="#ffba20"/><stop offset=".72" stop-color="#e87b0c"/><stop offset=".85" stop-color="#ffc531"/><stop offset="1" stop-color="#ec8b08"/></linearGradient>
+  <linearGradient id="wing" x1="0" y1="0" x2=".76" y2=".6"><stop stop-color="#e3f7ff"/><stop offset="1" stop-color="#679aff"/></linearGradient>
+  <filter id="lift" x="-55%" y="-55%" width="210%" height="230%"><feDropShadow dx="4" dy="19" stdDeviation="17" flood-color="#3264c7" flood-opacity=".29"/></filter>
+  <filter id="shadow" x="-60%" y="-65%" width="240%" height="270%"><feDropShadow dx="0" dy="9" stdDeviation="8" flood-color="#1336a1" flood-opacity=".3"/></filter>
+  <filter id="fine" x="-60%" y="-80%" width="240%" height="300%"><feDropShadow dx="0" dy="4" stdDeviation="3.2" flood-color="#13388d" flood-opacity=".25"/></filter>
+  <filter id="blur" x="-30%" y="-400%" width="160%" height="900%"><feGaussianBlur stdDeviation="12"/></filter>
+  <g id="coin">
+    <circle cx="6" cy="5" r="49" fill="url(#grooves)"/>
+    <circle cy="1" r="48" fill="#f29c0c"/><circle r="47" fill="url(#gold)" stroke="url(#rim)" stroke-width="4"/>
+    <circle cy="-1" r="38" stroke="#f6a31b" stroke-width="3.5"/><circle cy="1" r="37" stroke="#ffeb78" stroke-width="2.6"/>
+    <g stroke-linejoin="round" stroke-linecap="round" stroke-width="7.4">
+      <path d="M-16-17 0 1 16-17M-14 1H14M-14 12H14M0 1V25" stroke="#df8208"/>
+      <path d="M-16-20 0-2 16-20M-14-2H14M-14 9H14M0-2V22" stroke="#fff4a3"/>
+    </g>
+  </g>
+  <g id="stack"><path d="M-53 0v12a53 13 0 0 0 106 0V0" fill="url(#grooves)"/><ellipse rx="53" ry="13" fill="url(#gold)" stroke="#ffe26a" stroke-width="1.5"/><ellipse rx="44" ry="9" stroke="#f0a422" stroke-width="2"/><path d="M-51 5Q-4 25 51 5" stroke="#f79c21" stroke-width="1.5" opacity=".5"/></g>
+  <path id="glint" d="M0-22Q3-3 19 0Q3 3 0 22Q-3 3-19 0Q-3-3 0-22Z"/>
+  <path id="badge" d="M0-78C-14-78-27-60-61-56Q-75-54-75-41V-7C-75 45-31 72-7 83Q0 86 7 83C32 71 75 45 75-7V-41Q75-54 61-56C27-60 14-78 0-78Z"/>
+</defs>
+<!-- Flight path and a folded paper plane. -->
+<path d="M-4 261C79 267 130 211 101 186C73 162 34 202 70 225C124 259 128 144 144 120" stroke="#679cff" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="6 9" opacity=".65"/>
+<g transform="translate(61 87) rotate(-10)" filter="url(#shadow)">
+ <path d="M0 14 117-7 65 39Z" fill="url(#wing)"/><path d="M46 31 53 67 117-7" fill="#377aff"/><path d="M53 67 60 40 88 43" fill="#2851d5"/>
+ <path d="M57 39 117-7 94 68Z" fill="url(#wing)"/><path d="M0 14 117-7 46 31Z" stroke="#fff" stroke-width="2" fill="url(#tick)"/><path d="M57 39 117-7 94 68Z" stroke="#eaf7ff" stroke-width="2" fill="url(#tick)"/>
+</g>
+<use xlink:href="#glint" transform="translate(116 285) scale(.9)" fill="#ffbf24"/><use xlink:href="#glint" transform="translate(608 234) scale(.76)" fill="#fff"/><use xlink:href="#glint" transform="translate(652 331) scale(.67)" fill="#ffb724"/>
+<g transform="translate(585 139) rotate(22) scale(.88 .98)" filter="url(#shadow)"><use xlink:href="#coin"/></g>
+<ellipse cx="366" cy="507" rx="244" ry="14" fill="#4982e1" opacity=".25" filter="url(#blur)"/>
+<!-- Rounded clipboard, loose sheets and metal spring. -->
+<g transform="translate(343 263) rotate(8) translate(-169 -206)">
+ <g filter="url(#lift)"><rect x="-8" y="6" width="342" height="418" rx="36" fill="url(#boardSide)"/><rect width="338" height="416" rx="32" fill="url(#board)" stroke="url(#edge)" stroke-width="3"/></g>
+ <rect x="20" y="38" width="298" height="360" rx="16" fill="#8eacf4" filter="url(#fine)"/>
+ <rect x="19" y="34" width="300" height="360" rx="16" fill="#eaf2ff"/>
+ <rect x="20" y="31" width="298" height="359" rx="15" fill="#abbef1"/>
+ <rect x="20" y="27" width="298" height="358" rx="15" fill="url(#paper)" stroke="#fff" stroke-width="2"/>
+ <g filter="url(#fine)">
+   <path d="M88 55V24Q88 13 98 13H122Q134 13 135 0C140-41 198-41 203 0Q204 13 216 13H240Q250 13 250 24V55Z" fill="#6d8fc8"/>
+   <path d="M88 49V18Q88 7 98 7H122Q134 7 135-6C140-47 198-47 203-6Q204 7 216 7H240Q250 7 250 18V49Z" fill="url(#clasp)" stroke="white" stroke-width="2.5"/>
+   <circle cx="169" cy="-4" r="14" fill="#adc4f0" stroke="white" stroke-width="2"/><circle cx="169" cy="-3" r="10" fill="url(#boardSide)"/>
+   <rect x="82" y="28" width="174" height="33" rx="11" fill="#809ed5"/><rect x="82" y="24" width="174" height="33" rx="11" fill="url(#silver)" stroke="white" stroke-width="1.6"/><path d="M98 33H236" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+ </g>
+ <g font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-weight="bold">
+   <text x="170" y="112" text-anchor="middle" fill="#243f7c" font-size="32" letter-spacing="3">培训合同</text>
+   <path d="M54 139H282M54 163H222M54 187H265M54 215H272M54 300H241M54 324H275M54 348H151" stroke="#c6d9f6" stroke-width="10" stroke-linecap="round"/>
+   <path d="M50 254H286" stroke="#ffdc65" stroke-width="26"/><rect x="56" y="243" width="21" height="21" rx="5" fill="#376df8"/><path d="m61 253 5 5 7-9" stroke="white" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+ </g>
+</g>
+<!-- Magnifier and enlarged clause. -->
+<g transform="translate(430 314)" filter="url(#shadow)">
+ <g transform="rotate(40)">
+  <rect x="99" y="-14" width="74" height="31" rx="7" fill="url(#silver)"/>
+  <rect x="136" y="-25" width="150" height="54" rx="24" fill="url(#grip)"/>
+  <rect x="133" y="-24" width="32" height="52" rx="9" fill="url(#silver)"/><rect x="145" y="-25" width="6" height="54" rx="3" fill="url(#clasp)"/>
+  <path d="M177-14H260" stroke="#9fcaff" stroke-width="4" stroke-linecap="round" opacity=".56"/>
+ </g>
+ <circle cx="-3" cy="6" r="121" fill="#1537b8"/><circle r="121" fill="url(#ring)" stroke="url(#edge)" stroke-width="3"/>
+ <circle r="109" fill="url(#metal)" stroke="#2054c4" stroke-width="2"/>
+ <circle r="100" fill="url(#glass)" stroke="#5582d2" stroke-width="2.4"/>
+ <g transform="rotate(8)">
+   <path d="M-57-60H48M-71-38H66M-67 49H73M-46 71H35" stroke="#c1d7f5" stroke-width="10" stroke-linecap="round"/>
+   <path d="M-84-7Q-8-12 85-10L81 25Q-3 20-86 25Z" fill="#ffdb54"/>
+   <text x="2" y="16" text-anchor="middle" fill="#123873" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="36" font-weight="bold" letter-spacing="3">退费条款</text>
+ </g>
+ <path d="M-91-30A96 96 0 0 1 68-67Q-26-73-86 41A96 96 0 0 1-91-30Z" fill="url(#shine)"/>
+ <path d="M-87-30Q-77-59-51-76M89 17Q86 39 68 60" stroke="white" stroke-width="6" stroke-linecap="round" opacity=".88"/>
+ <path d="M-111-27A115 115 0 0 1 39-108" stroke="white" stroke-width="4" stroke-linecap="round" opacity=".78"/>
+</g>
+<!-- Security badge and yuan coins. -->
+<g transform="translate(147 390) rotate(-14) scale(.96 1)" filter="url(#shadow)">
+ <use xlink:href="#badge" transform="translate(6 6)" fill="url(#boardSide)" stroke="#1e50d3" stroke-width="3"/>
+ <use xlink:href="#badge" fill="url(#shield)" stroke="url(#edge)" stroke-width="5"/>
+ <use xlink:href="#badge" transform="scale(.84)" fill="url(#shield)" stroke="#bfebff" stroke-width="2.1"/>
+ <path d="m-33 2 24 26 43-46" stroke="#1c53cb" stroke-width="19" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="m-33-4 24 26 43-46" stroke="url(#tick)" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(262 484)" filter="url(#fine)">
+ <use xlink:href="#stack"/><use xlink:href="#stack" x="4" y="-15"/><use xlink:href="#stack" x="2" y="-30"/><use xlink:href="#stack" x="5" y="-45"/>
+ <use xlink:href="#coin" transform="translate(76 -14) rotate(17) scale(.81 .92)"/>
+</g>
+<use xlink:href="#glint" transform="translate(197 421) scale(.8)" fill="white"/><use xlink:href="#glint" transform="translate(534 64) scale(.53)" fill="white"/>
+</svg>

@@ -1,0 +1,13 @@
+Third-party notices / 浏览器演示版组件说明
+
+Pyodide 0.27.7 — Mozilla Public License 2.0 (MPL-2.0.txt).
+Source: https://github.com/pyodide/pyodide/tree/0.27.7
+Python 3.12 — Python Software Foundation License (Python-LICENSE.txt).
+Source: https://github.com/python/cpython/tree/3.12
+PDF.js 4.10.38 — Apache-2.0; see pdfjs-dist-LICENSE.txt and notices under pdf/.
+Source: https://github.com/mozilla/pdf.js/tree/v4.10.38
+Tesseract.js 6.0.1 and tesseract.js-core 6.0.0 — Apache-2.0; respective licenses and bundled notices accompany the browser build.
+Source: https://github.com/naptha/tesseract.js and https://github.com/naptha/tesseract.js-core
+Chinese Simplified traineddata — Tesseract OCR tessdata, Apache-2.0, redistributed from the @tesseract.js-data/chi_sim 1.0.0 package (4.0.0 model).
+Source: https://github.com/tesseract-ocr/tessdata and https://github.com/naptha/tessdata
+The project does not send user documents to these component providers.
